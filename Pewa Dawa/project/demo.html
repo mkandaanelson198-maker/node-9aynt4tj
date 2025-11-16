@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced E-commerce Features Demo</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link href="enhanced-styles.css" rel="stylesheet">
+    <style>
+        body { padding: 20px; background: #f8f9fa; }
+        .demo-section { 
+            background: white; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .demo-title { color: #2563eb; margin-bottom: 15px; }
+        .feature-demo { margin: 15px 0; padding: 10px; background: #f8f9fa; border-radius: 5px; }
+        .test-button { 
+            background: #2563eb; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            margin: 5px;
+        }
+        .test-button:hover { background: #1d4ed8; }
+        .cart-icon-demo { 
+            position: relative; 
+            display: inline-block; 
+            margin: 10px;
+            font-size: 1.5rem;
+        }
+        #searchDemo { width: 300px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>🚀 Enhanced E-commerce Features Demo</h1>
+    
+    <div class="demo-section">
+        <h2 class="demo-title">1. Advanced Search with Suggestions</h2>
+        <div class="feature-demo">
+            <p>Type to see auto-suggestions (try "nivea", "hair", or "baby"):</p>
+            <div style="position: relative; display: inline-block;">
+                <input type="text" id="searchDemo" placeholder="Search products..." />
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">2. Cart Management System</h2>
+        <div class="feature-demo">
+            <p>Cart Icon with Count:</p>
+            <div class="cart-icon-demo cart-icon" onclick="toggleCartSidebar(true)">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            
+            <p>Test Cart Functions:</p>
+            <button class="test-button" onclick="addToCart(1)">Add Product to Cart</button>
+            <button class="test-button" onclick="toggleCartSidebar(true)">Open Cart Sidebar</button>
+            <button class="test-button" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">3. Notification System</h2>
+        <div class="feature-demo">
+            <p>Test different notification types:</p>
+            <button class="test-button" onclick="showCartNotification('Test Product', 'added')">Add Notification</button>
+            <button class="test-button" onclick="showCartNotification('Test Product', 'removed')">Remove Notification</button>
+            <button class="test-button" onclick="showCartNotification('Test Product', 'added to wishlist')">Wishlist Notification</button>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">4. Product Display</h2>
+        <div class="feature-demo">
+            <p>Sample products with enhanced features:</p>
+            <div class="products-grid" id="demoProductsGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">5. Features Summary</h2>
+        <div class="feature-demo">
+            <h4>✅ Implemented Features:</h4>
+            <ul>
+                <li>🛒 <strong>Advanced Cart System</strong> - Add, remove, update quantities, persistent storage</li>
+                <li>🔍 <strong>Smart Search</strong> - Auto-suggestions with product, category, and brand results</li>
+                <li>❤️ <strong>Wishlist & Compare</strong> - Save favorites and compare up to 4 products</li>
+                <li>🔔 <strong>Real-time Notifications</strong> - Toast notifications for all user actions</li>
+                <li>📱 <strong>Mobile Responsive</strong> - All features work perfectly on mobile devices</li>
+                <li>💾 <strong>Persistent Storage</strong> - Cart, wishlist, and compare data saved locally</li>
+                <li>🎨 <strong>Professional UI</strong> - Modern design with smooth animations</li>
+                <li>🗂️ <strong>Dynamic Dropdowns</strong> - Category menus populate automatically with product counts</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Include the main script functionality
+        const products = [
+            {
+                id: 1,
+                name: "Advanced Hair Growth Cream 100ml",
+                category: "haircare", 
+                price: 2480,
+                originalPrice: null,
+                image: "https://m.media-amazon.com/images/I/61AJUn5cpeL._SL1080_.jpg",
+                description: "Premium hair growth formula with natural ingredients.",
+                badge: "bestseller",
+                rating: 4.8
+            },
+            {
+                id: 2,
+                name: "Nivea Deep Anti-Perspirant Roll-on 50ml",
+                category: "skincare",
+                price: 320,
+                originalPrice: 600,
+                image: "https://img.nivea.com/-/media/miscellaneous/media-center-items/0/9/e/366161-web_1010x1180_transparent_png.webp?mw=960&hash=BB8EABEF5DB822751EF8EF694D29A53E",
+                description: "Long-lasting protection with 48-hour freshness.",
+                badge: "sale",
+                rating: 4.6
+            },
+            {
+                id: 3,
+                name: "Johnson's Baby Lotion 250ml",
+                category: "baby",
+                price: 420,
+                originalPrice: null,
+                image: "https://images.ctfassets.net/3vnc73o2e0fb/1LqZbuv9Fvu9SkKXYsIrZR/2b4a5950f621858953589f73ce9e7758/jns_381371175604_500ml_00000_1000wx1000h.jpeg?fm=webp&w=1024",
+                description: "Gentle moisturizing lotion for baby's delicate skin.",
+                badge: null,
+                rating: 4.7
+            }
+        ];
+
+        // Cart management
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+        let compareList = JSON.parse(localStorage.getItem('compareList')) || [];
+
+        // Enhanced cart functions
+        function addToCart(productId, quantity = 1) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            
+            const existingItem = cart.find(item => item.id === productId);
+            
+            if (existingItem) {
+                existingItem.quantity += quantity;
+            } else {
+                cart.push({ ...product, quantity });
+            }
+            
+            saveCart();
+            updateCartUI();
+            showCartNotification(product.name, 'added');
+        }
+
+        function removeFromCart(productId) {
+            const product = products.find(p => p.id === productId);
+            cart = cart.filter(item => item.id !== productId);
+            saveCart();
+            updateCartUI();
+            showCartNotification(product?.name || 'Item', 'removed');
+        }
+
+        function clearCart() {
+            cart = [];
+            saveCart();
+            updateCartUI();
+            showCartNotification('Cart', 'cleared');
+        }
+
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+
+        function calculateCartTotal() {
+            return cart.reduce((total, item) => total + (item.price * item.quantity), 0);
+        }
+
+        function getCartItemCount() {
+            return cart.reduce((count, item) => count + item.quantity, 0);
+        }
+
+        function updateCartUI() {
+            const cartCountElements = document.querySelectorAll('.cart-count');
+            const itemCount = getCartItemCount();
+            
+            cartCountElements.forEach(element => {
+                element.textContent = itemCount;
+                element.style.display = itemCount > 0 ? 'inline' : 'none';
+            });
+            
+            renderCartSidebar();
+        }
+
+        function renderCartSidebar() {
+            let cartSidebar = document.getElementById('cartSidebar');
+            if (!cartSidebar) {
+                cartSidebar = document.createElement('div');
+                cartSidebar.id = 'cartSidebar';
+                cartSidebar.className = 'cart-sidebar';
+                document.body.appendChild(cartSidebar);
+            }
+            
+            const total = calculateCartTotal();
+            const itemCount = getCartItemCount();
+            
+            cartSidebar.innerHTML = `
+                <div class="cart-sidebar-header">
+                    <h3>Shopping Cart (${itemCount})</h3>
+                    <button class="close-cart" onclick="toggleCartSidebar(false)">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="cart-sidebar-body">
+                    ${cart.length === 0 ? 
+                        '<div class="empty-cart"><p>Your cart is empty</p><i class="fas fa-shopping-cart"></i></div>' :
+                        cart.map(item => `
+                            <div class="cart-item">
+                                <img src="${item.image}" alt="${item.name}" class="cart-item-image">
+                                <div class="cart-item-details">
+                                    <h4 class="cart-item-name">${item.name}</h4>
+                                    <p class="cart-item-price">KES ${item.price.toLocaleString()}</p>
+                                    <div class="cart-item-quantity">
+                                        <button onclick="updateCartQuantity(${item.id}, ${item.quantity - 1})" class="qty-btn">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <span class="quantity">${item.quantity}</span>
+                                        <button onclick="updateCartQuantity(${item.id}, ${item.quantity + 1})" class="qty-btn">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button onclick="removeFromCart(${item.id})" class="remove-item">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        `).join('')
+                    }
+                </div>
+                ${cart.length > 0 ? `
+                    <div class="cart-sidebar-footer">
+                        <div class="cart-total">
+                            <strong>Total: KES ${total.toLocaleString()}</strong>
+                        </div>
+                        <div class="cart-actions">
+                            <button class="btn btn-outline" onclick="toggleCartSidebar(false)">Continue Shopping</button>
+                            <button class="btn btn-primary">Checkout</button>
+                        </div>
+                    </div>
+                ` : ''}
+            `;
+        }
+
+        function updateCartQuantity(productId, newQuantity) {
+            newQuantity = parseInt(newQuantity);
+            if (newQuantity <= 0) {
+                removeFromCart(productId);
+                return;
+            }
+            
+            const item = cart.find(item => item.id === productId);
+            if (item) {
+                item.quantity = newQuantity;
+                saveCart();
+                updateCartUI();
+            }
+        }
+
+        function toggleCartSidebar(show) {
+            const cartSidebar = document.getElementById('cartSidebar');
+            if (cartSidebar) {
+                cartSidebar.classList.toggle('active', show);
+            }
+        }
+
+        function showCartNotification(productName, action) {
+            const notification = document.createElement('div');
+            notification.className = 'cart-notification';
+            
+            const iconMap = {
+                'added': 'fas fa-check-circle',
+                'removed': 'fas fa-times-circle',
+                'cleared': 'fas fa-trash',
+                'added to wishlist': 'fas fa-heart',
+                'removed from wishlist': 'far fa-heart'
+            };
+            
+            notification.innerHTML = `
+                <div class="notification-content">
+                    <i class="${iconMap[action] || 'fas fa-info-circle'}"></i>
+                    <span><strong>${productName}</strong> ${action}!</span>
+                </div>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => notification.classList.add('show'), 100);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    if (document.body.contains(notification)) {
+                        document.body.removeChild(notification);
+                    }
+                }, 300);
+            }, 3000);
+        }
+
+        // Search functionality
+        function setupAdvancedSearch() {
+            const searchInput = document.getElementById('searchDemo');
+            if (!searchInput) return;
+            
+            const suggestionsContainer = document.createElement('div');
+            suggestionsContainer.className = 'search-suggestions';
+            suggestionsContainer.style.display = 'none';
+            searchInput.parentNode.appendChild(suggestionsContainer);
+            
+            searchInput.addEventListener('input', (e) => {
+                const query = e.target.value.toLowerCase().trim();
+                
+                if (query.length < 2) {
+                    suggestionsContainer.style.display = 'none';
+                    return;
+                }
+                
+                const suggestions = getSearchSuggestions(query);
+                renderSearchSuggestions(suggestions, suggestionsContainer);
+            });
+        }
+
+        function getSearchSuggestions(query) {
+            const suggestions = new Set();
+            
+            products.forEach(product => {
+                if (product.name.toLowerCase().includes(query)) {
+                    suggestions.add({
+                        type: 'product',
+                        text: product.name,
+                        data: product
+                    });
+                }
+                
+                if (product.category.toLowerCase().includes(query)) {
+                    suggestions.add({
+                        type: 'category',
+                        text: product.category,
+                        data: product.category
+                    });
+                }
+            });
+            
+            return Array.from(suggestions).slice(0, 6);
+        }
+
+        function renderSearchSuggestions(suggestions, container) {
+            if (suggestions.length === 0) {
+                container.style.display = 'none';
+                return;
+            }
+            
+            container.innerHTML = suggestions.map(suggestion => `
+                <div class="suggestion-item">
+                    <i class="fas fa-${suggestion.type === 'product' ? 'box' : 'tags'}"></i>
+                    <span>${suggestion.text}</span>
+                    <small>${suggestion.type}</small>
+                </div>
+            `).join('');
+            
+            container.style.display = 'block';
+        }
+
+        // Load demo products
+        function loadDemoProducts() {
+            const grid = document.getElementById('demoProductsGrid');
+            if (!grid) return;
+
+            grid.innerHTML = products.map(product => `
+                <div class="product-card" style="border: 1px solid #eee; border-radius: 8px; overflow: hidden;">
+                    <div class="product-image-container" style="height: 200px; overflow: hidden;">
+                        <img src="${product.image}" alt="${product.name}" style="width: 100%; height: 100%; object-fit: cover;">
+                        ${product.badge ? `<span class="product-badge ${product.badge}" style="position: absolute; top: 10px; left: 10px; background: #2563eb; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.75rem;">${product.badge}</span>` : ''}
+                    </div>
+                    <div style="padding: 15px;">
+                        <h3 style="font-size: 0.9rem; margin: 0 0 5px 0;">${product.name}</h3>
+                        <p style="color: #666; font-size: 0.8rem; margin: 0 0 10px 0;">${product.description}</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <span style="font-weight: bold; color: #2563eb;">KES ${product.price.toLocaleString()}</span>
+                                ${product.originalPrice ? `<span style="text-decoration: line-through; color: #999; font-size: 0.8rem; margin-left: 5px;">KES ${product.originalPrice.toLocaleString()}</span>` : ''}
+                            </div>
+                            <button onclick="addToCart(${product.id})" style="background: #2563eb; color: white; border: none; padding: 8px 12px; border-radius: 4px; cursor: pointer; font-size: 0.8rem;">
+                                <i class="fas fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Initialize everything
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartUI();
+            setupAdvancedSearch();
+            loadDemoProducts();
+            console.log('✅ Enhanced e-commerce features loaded successfully!');
+        });
+    </script>
+</body>
+</html>

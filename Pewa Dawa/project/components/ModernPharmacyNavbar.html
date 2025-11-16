@@ -1,0 +1,302 @@
+<!-- Modern Pharmacy Navbar Component -->
+<header class="modern-pharmacy-navbar bg-white shadow-lg sticky top-0 z-50">
+  <!-- Top Bar -->
+  <div class="top-bar bg-gray-50 border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-10 text-sm">
+        <div class="flex items-center space-x-6">
+          <div class="flex items-center space-x-2 text-gray-600">
+            <a href="#" class="hover:text-green-600 transition-colors">About Us</a>
+            <span>|</span>
+            <a href="#" class="hover:text-green-600 transition-colors">Offers</a>
+            <span>|</span>
+            <a href="#" class="hover:text-green-600 transition-colors">Return Policy</a>
+            <span>|</span>
+            <a href="#" class="hover:text-green-600 transition-colors">Terms & Conditions</a>
+          </div>
+        </div>
+        <div class="flex items-center space-x-4">
+          <div class="text-gray-600">
+            <span class="text-xs">License No: </span>
+            <span class="font-medium text-green-600">BU202504990</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <a href="#" aria-label="WhatsApp" class="text-green-500 hover:text-green-600">
+              <i class="fab fa-whatsapp w-4 h-4"></i>
+            </a>
+            <a href="#" aria-label="Instagram" class="text-pink-500 hover:text-pink-600">
+              <i class="fab fa-instagram w-4 h-4"></i>
+            </a>
+            <a href="#" aria-label="Facebook" class="text-blue-500 hover:text-blue-600">
+              <i class="fab fa-facebook w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <div class="main-nav max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <div class="flex items-center">
+          <div class="logo-container w-12 h-12 bg-gradient-to-r from-green-500 to-blue-500 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-xl">P</span>
+          </div>
+          <div class="ml-3">
+            <h1 class="text-2xl font-bold">
+              <span class="text-green-600">PEWA</span>
+              <span class="text-blue-600">DAWA</span>
+            </h1>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Selector -->
+      <div class="hidden lg:flex items-center space-x-2 text-sm">
+        <i class="fas fa-map-marker-alt w-4 h-4 text-red-500"></i>
+        <button class="location-selector text-gray-700 hover:text-green-600 font-medium">
+          Set your location
+          <i class="fas fa-chevron-down w-4 h-4 ml-1 inline"></i>
+        </button>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="search-container flex-1 max-w-2xl mx-8">
+        <div class="relative">
+          <input
+            type="text"
+            id="main-search-input"
+            placeholder="Search for Supplements..."
+            class="search-input w-full px-4 py-3 pr-12 text-gray-700 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
+          />
+          <button class="search-button absolute right-2 top-1/2 transform -translate-y-1/2 bg-green-500 hover:bg-green-600 text-white p-2 rounded-lg transition-colors">
+            <i class="fas fa-search w-5 h-5"></i>
+          </button>
+          
+          <!-- Search Dropdown Results -->
+          <div id="search-dropdown" class="search-dropdown absolute top-full left-0 right-0 mt-2 bg-white rounded-lg shadow-xl border border-gray-200 max-h-96 overflow-y-auto hidden z-50">
+            <div id="search-results-container">
+              <!-- Search results will be populated here -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Icons -->
+      <div class="flex items-center space-x-6">
+        <button class="action-icon flex flex-col items-center text-gray-600 hover:text-green-600 transition-colors">
+          <i class="fas fa-user w-6 h-6"></i>
+          <span class="text-xs mt-1">Account</span>
+        </button>
+        <button class="action-icon flex flex-col items-center text-gray-600 hover:text-green-600 transition-colors">
+          <i class="fas fa-chart-bar w-6 h-6"></i>
+          <span class="text-xs mt-1">Compare</span>
+        </button>
+        <button class="action-icon flex flex-col items-center text-gray-600 hover:text-green-600 transition-colors">
+          <i class="fas fa-heart w-6 h-6"></i>
+          <span class="text-xs mt-1">Wishlist</span>
+        </button>
+        <a href="cart.html" class="action-icon flex flex-col items-center text-gray-600 hover:text-green-600 transition-colors relative">
+          <i class="fas fa-shopping-bag w-6 h-6"></i>
+          <span class="text-xs mt-1">Cart</span>
+          <span id="cart-count-badge" class="cart-badge absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-toggle" class="mobile-menu-btn lg:hidden ml-4 p-2 text-gray-600 hover:text-green-600">
+        <i class="fas fa-bars w-6 h-6" id="menu-icon"></i>
+        <i class="fas fa-times w-6 h-6 hidden" id="close-icon"></i>
+      </button>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav border-t border-gray-200">
+      <nav class="flex items-center justify-between py-4">
+        <div class="flex items-center space-x-8">
+          <!-- Shop By Category -->
+          <div class="nav-dropdown relative">
+            <button class="nav-dropdown-trigger flex items-center space-x-1 text-gray-700 hover:text-green-600 font-medium transition-colors" data-dropdown="category">
+              <i class="fas fa-bars w-4 h-4"></i>
+              <span>Shop By Category</span>
+              <i class="fas fa-chevron-down w-4 h-4"></i>
+            </button>
+            <div class="nav-dropdown-menu absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-200 py-2 z-10 hidden" id="category-dropdown">
+              <div class="grid grid-cols-1 gap-1 px-2">
+                <a href="products.html?category=skincare" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Skincare</a>
+                <a href="products.html?category=supplements" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Supplements</a>
+                <a href="products.html?category=baby-care" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Baby Care</a>
+                <a href="products.html?category=hair-care" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Hair Care</a>
+                <a href="products.html?category=men-care" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Men Care</a>
+                <a href="products.html?category=women-care" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Women Care</a>
+                <a href="products.html?category=medical-devices" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded">Medical Devices</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shop By Condition -->
+          <div class="nav-dropdown relative">
+            <button class="nav-dropdown-trigger flex items-center space-x-1 text-gray-700 hover:text-green-600 font-medium transition-colors" data-dropdown="condition">
+              <span>Shop By Condition</span>
+              <i class="fas fa-chevron-down w-4 h-4"></i>
+            </button>
+            <div class="nav-dropdown-menu absolute top-full left-0 mt-2 w-80 bg-white rounded-lg shadow-xl border border-gray-200 py-4 z-10 hidden" id="condition-dropdown">
+              <div class="grid grid-cols-2 gap-2 px-4">
+                <a href="products.html?category=aches-pains" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Aches & Pains</a>
+                <a href="products.html?category=cough-flu" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Cough & Flu</a>
+                <a href="products.html?category=allergies" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Allergies</a>
+                <a href="products.html?category=diabetes" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Diabetes</a>
+                <a href="products.html?category=digestive" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Digestive Issues</a>
+                <a href="products.html?category=arthritis-joint-pain" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Arthritis & Joint Pain</a>
+                <a href="products.html?category=eye-care" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Eye Care</a>
+                <a href="products.html?category=mens-health" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Men's Health</a>
+                <a href="products.html?category=mental-health" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Mental Health</a>
+                <a href="products.html?category=contraceptives" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Contraceptives</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brands -->
+          <div class="nav-dropdown relative">
+            <button class="nav-dropdown-trigger flex items-center space-x-1 text-gray-700 hover:text-green-600 font-medium transition-colors" data-dropdown="brands">
+              <span>Brands</span>
+              <i class="fas fa-chevron-down w-4 h-4"></i>
+            </button>
+            <div class="nav-dropdown-menu absolute top-full left-0 mt-2 w-72 bg-white rounded-lg shadow-xl border border-gray-200 py-4 z-10 hidden" id="brands-dropdown">
+              <div class="grid grid-cols-2 gap-2 px-4">
+                <a href="products.html?brand=panadol" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Panadol</a>
+                <a href="products.html?brand=gaviscon" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Gaviscon</a>
+                <a href="products.html?brand=cetaphil" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Cetaphil</a>
+                <a href="products.html?brand=dettol" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Dettol</a>
+                <a href="products.html?brand=pampers" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Pampers</a>
+                <a href="products.html?brand=huggies" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Huggies</a>
+                <a href="products.html?brand=durex" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Durex</a>
+                <a href="products.html?brand=berocca" class="dropdown-item px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 rounded transition-colors">Berocca</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- New Arrivals -->
+          <div class="relative">
+            <a href="products.html?filter=new-arrivals" class="text-gray-700 hover:text-green-600 font-medium transition-colors">
+              New Arrivals
+            </a>
+            <span class="absolute -top-2 -right-2 bg-yellow-400 text-yellow-800 text-xs px-2 py-0.5 rounded-full font-medium">
+              New
+            </span>
+          </div>
+
+          <!-- Trending -->
+          <a href="products.html?filter=trending" class="text-gray-700 hover:text-green-600 font-medium transition-colors">
+            Trending
+          </a>
+
+          <!-- Offers -->
+          <div class="relative">
+            <a href="products.html?filter=offers" class="text-gray-700 hover:text-green-600 font-medium transition-colors">
+              Offers
+            </a>
+            <span class="absolute -top-2 -right-2 bg-blue-500 text-white text-xs px-2 py-0.5 rounded-full font-medium">
+              New
+            </span>
+          </div>
+
+          <!-- Best Sellers -->
+          <a href="products.html?filter=best-sellers" class="text-gray-700 hover:text-green-600 font-medium transition-colors">
+            Best Sellers
+          </a>
+        </div>
+
+        <div class="flex items-center space-x-4">
+          <!-- Store Location -->
+          <button class="store-location-btn flex items-center space-x-2 text-green-600 hover:text-green-700 font-medium transition-colors">
+            <i class="fas fa-map-marker-alt w-4 h-4"></i>
+            <span>Store Location</span>
+          </button>
+
+          <!-- Prescription -->
+          <button class="prescription-btn bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-lg font-medium transition-colors flex items-center space-x-2">
+            <i class="fas fa-phone w-4 h-4"></i>
+            <span>Prescription</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu lg:hidden bg-white border-t border-gray-200 hidden">
+    <div class="px-4 py-6 space-y-4">
+      <div class="mobile-search mb-4">
+        <div class="relative">
+          <input
+            type="text"
+            placeholder="Search products..."
+            class="w-full px-4 py-3 pr-12 text-gray-700 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+          />
+          <button class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-green-500 text-white p-2 rounded-lg">
+            <i class="fas fa-search w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        <button class="mobile-dropdown-trigger w-full text-left px-3 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 rounded-lg font-medium flex items-center justify-between" data-mobile-dropdown="category">
+          Shop By Category
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="mobile-dropdown-content hidden pl-4 space-y-1" id="mobile-category-dropdown">
+          <a href="products.html?category=skincare" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Skincare</a>
+          <a href="products.html?category=supplements" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Supplements</a>
+          <a href="products.html?category=baby-care" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Baby Care</a>
+          <a href="products.html?category=hair-care" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Hair Care</a>
+        </div>
+
+        <button class="mobile-dropdown-trigger w-full text-left px-3 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 rounded-lg font-medium flex items-center justify-between" data-mobile-dropdown="condition">
+          Shop By Condition
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="mobile-dropdown-content hidden pl-4 space-y-1" id="mobile-condition-dropdown">
+          <a href="products.html?category=aches-pains" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Aches & Pains</a>
+          <a href="products.html?category=cough-flu" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Cough & Flu</a>
+          <a href="products.html?category=allergies" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Allergies</a>
+          <a href="products.html?category=diabetes" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Diabetes</a>
+        </div>
+
+        <button class="mobile-dropdown-trigger w-full text-left px-3 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 rounded-lg font-medium flex items-center justify-between" data-mobile-dropdown="brands">
+          Brands
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="mobile-dropdown-content hidden pl-4 space-y-1" id="mobile-brands-dropdown">
+          <a href="products.html?brand=panadol" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Panadol</a>
+          <a href="products.html?brand=gaviscon" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Gaviscon</a>
+          <a href="products.html?brand=cetaphil" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Cetaphil</a>
+          <a href="products.html?brand=dettol" class="block px-3 py-2 text-sm text-gray-600 hover:text-green-600">Dettol</a>
+        </div>
+
+        <a href="products.html?filter=new-arrivals" class="block px-3 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 rounded-lg font-medium">
+          New Arrivals
+        </a>
+        <a href="products.html?filter=trending" class="block px-3 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 rounded-lg font-medium">
+          Trending
+        </a>
+        <a href="products.html?filter=offers" class="block px-3 py-2 text-gray-700 hover:bg-green-50 hover:text-green-600 rounded-lg font-medium">
+          Offers
+        </a>
+      </div>
+      <div class="border-t pt-4 space-y-2">
+        <button class="w-full flex items-center justify-center space-x-2 text-green-600 hover:text-green-700 font-medium py-2">
+          <i class="fas fa-map-marker-alt w-4 h-4"></i>
+          <span>Store Location</span>
+        </button>
+        <button class="w-full bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center justify-center space-x-2">
+          <i class="fas fa-phone w-4 h-4"></i>
+          <span>Prescription</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

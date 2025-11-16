@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Pewa Dawa</title>
+    <link rel="icon" type="image/png" href="Photos/Logos/pewa dawa.PNG">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link href="css/modern-navbar.css" rel="stylesheet" />
+    <link href="css/navbar-components.css" rel="stylesheet" />
+    <style>
+        
+    </style>
+</head>
+<body>
+    <!-- Modern Navbar -->
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="top-bar-container">
+        <div class="top-bar-left">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-phone" aria-hidden="true"></i>
+              <span>0729211611</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <span>info@pewadawa.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              <span>Nairobi, Kenya</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="top-bar-right">
+          <div class="top-bar-info">
+            <div class="info-item">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              <span>Mon-Sun: 24hrs</span>
+            </div>
+            <div class="info-item">
+              <span class="delivery-badge">Free Delivery in Nairobi for Orders Above 3,000</span>
+            </div>
+            <div class="info-item">
+              <a href="#" class="account-link">
+                <i class="fas fa-user" aria-hidden="true"></i>
+                <span>My Account</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="modern-navbar" role="navigation" aria-label="Main Navigation">
+      <div class="main-navbar">
+        <div class="nav-container">
+          <!-- Brand Logo -->
+          <div class="nav-brand">
+            <a href="index.html" class="brand-link">
+              <img src="svg/file (1).svg" alt="PEWA DAWA" class="brand-logo" />
+              <span class="brand-text">PEWA DAWA</span>
+            </a>
+          </div>
+
+          <!-- Navigation Menu -->
+          <nav class="nav-menu-container" id="navMenuContainer">
+            <ul class="nav-menu" id="mainMenu">
+              <li class="nav-item">
+                <a href="index.html" class="nav-link">Home</a>
+              </li>
+              
+              <li class="nav-item">
+                <a href="products.html" class="nav-link">Shop All</a>
+              </li>
+
+              <!-- Conditions Dropdown -->
+              <li class="nav-item dropdown" tabindex="0" aria-haspopup="true" aria-expanded="false">
+                <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true">
+                  Conditions <i class="fas fa-chevron-down dropdown-arrow"></i>
+                </a>
+                
+                <div class="dropdown-menu mega-menu" role="menu">
+                  <div class="mega-menu-container">
+                    <div class="mega-column">
+                      <h3 class="mega-title">Common Conditions</h3>
+                      <div class="mega-items">
+                        <a href="products.html?category=aches-pains" class="dropdown-item">
+                          <i class="fas fa-pills" aria-hidden="true"></i>
+                          <span>Aches & Pains</span>
+                        </a>
+                        <a href="products.html?category=cough-flu" class="dropdown-item">
+                          <i class="fas fa-thermometer-half" aria-hidden="true"></i>
+                          <span>Cough & Flu</span>
+                        </a>
+                        <a href="products.html?category=allergies" class="dropdown-item">
+                          <i class="fas fa-leaf" aria-hidden="true"></i>
+                          <span>Allergies</span>
+                        </a>
+                        <a href="products.html?category=diabetes" class="dropdown-item">
+                          <i class="fas fa-syringe" aria-hidden="true"></i>
+                          <span>Diabetes</span>
+                        </a>
+                        <a href="products.html?category=digestive" class="dropdown-item">
+                          <i class="fas fa-stomach" aria-hidden="true"></i>
+                          <span>Digestive Issues</span>
+                        </a>
+                        <a href="products.html?category=arthritis-joint-pain" class="dropdown-item">
+                          <i class="fas fa-bone" aria-hidden="true"></i>
+                          <span>Arthritis & Joint Pain</span>
+                        </a>
+                      </div>
+                    </div>
+                    
+                    <div class="mega-column">
+                      <h3 class="mega-title">Specialized Care</h3>
+                      <div class="mega-items">
+                        <a href="products.html?category=eyecare" class="dropdown-item">
+                          <i class="fas fa-eye" aria-hidden="true"></i>
+                          <span>Eye Care</span>
+                        </a>
+                        <a href="products.html?category=mens-health" class="dropdown-item">
+                          <i class="fas fa-mars" aria-hidden="true"></i>
+                          <span>Men's Health</span>
+                        </a>
+                        <a href="products.html?category=mental-health" class="dropdown-item">
+                          <i class="fas fa-brain" aria-hidden="true"></i>
+                          <span>Mental Health</span>
+                        </a>
+                        <a href="products.html?category=contraceptives" class="dropdown-item">
+                          <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                          <span>Contraceptives</span>
+                        </a>
+                        <a href="products.html?category=oral-care" class="dropdown-item">
+                          <i class="fas fa-tooth" aria-hidden="true"></i>
+                          <span>Dental Care</span>
+                        </a>
+                        <a href="products.html?category=first-aid" class="dropdown-item">
+                          <i class="fas fa-first-aid" aria-hidden="true"></i>
+                          <span>First Aid</span>
+                        </a>
+                      </div>
+                    </div>
+                    
+                    <div class="mega-column featured-column">
+                      <h3 class="mega-title">Featured Products</h3>
+                      <div class="featured-products">
+                        <div class="featured-product">
+                          <img src="Photos/Pain Relief/Panadol Advance 500mg Tablets 20_s.JPG" alt="Pain Relief" />
+                          <span>Pain Relief</span>
+                        </div>
+                        <div class="featured-product">
+                          <img src="Photos/Supplements/Vitamin C Gummies Lemon 30_s.webp" alt="Vitamins" />
+                          <span>Vitamins & Supplements</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Prescriptions Dropdown -->
+              <li class="nav-item dropdown" tabindex="0" aria-haspopup="true" aria-expanded="false">
+                <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true">
+                  Prescriptions <i class="fas fa-chevron-down dropdown-arrow"></i>
+                </a>
+                
+                <div class="dropdown-menu mega-menu" role="menu">
+                  <div class="mega-menu-container">
+                    <div class="mega-column">
+                      <h3 class="mega-title">Prescription Categories</h3>
+                      <div class="mega-items">
+                        <a href="products.html?category=family-planning" class="dropdown-item">
+                          <i class="fas fa-heart" aria-hidden="true"></i>
+                          <span>Family Planning</span>
+                        </a>
+                        <a href="products.html?category=anti-infective" class="dropdown-item">
+                          <i class="fas fa-shield-virus" aria-hidden="true"></i>
+                          <span>Anti Infective</span>
+                        </a>
+                        <a href="products.html?category=analgesics" class="dropdown-item">
+                          <i class="fas fa-tablets" aria-hidden="true"></i>
+                          <span>Analgesics</span>
+                        </a>
+                        <a href="products.html?category=genito-urinary" class="dropdown-item">
+                          <i class="fas fa-prescription" aria-hidden="true"></i>
+                          <span>Genito-Urinary</span>
+                        </a>
+                        <a href="products.html?category=dermatological" class="dropdown-item">
+                          <i class="fas fa-hand-holding-medical" aria-hidden="true"></i>
+                          <span>Dermatological</span>
+                        </a>
+                      </div>
+                    </div>
+                    
+                    <div class="mega-column">
+                      <h3 class="mega-title">Healthcare Equipment</h3>
+                      <div class="mega-items">
+                        <a href="products.html?category=medical-devices" class="dropdown-item">
+                          <i class="fas fa-stethoscope" aria-hidden="true"></i>
+                          <span>Medical Devices</span>
+                        </a>
+                        <a href="products.html?category=testing-kits" class="dropdown-item">
+                          <i class="fas fa-vial" aria-hidden="true"></i>
+                          <span>Testing Kits</span>
+                        </a>
+                        <a href="products.html?category=anti-allergens" class="dropdown-item">
+                          <i class="fas fa-allergies" aria-hidden="true"></i>
+                          <span>Anti Allergens</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Personal Care Dropdown -->
+              <li class="nav-item dropdown" tabindex="0" aria-haspopup="true" aria-expanded="false">
+                <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true">
+                  Personal Care <i class="fas fa-chevron-down dropdown-arrow"></i>
+                </a>
+                
+                <div class="dropdown-menu" role="menu">
+                  <div class="dropdown-items">
+                    <a href="products.html?category=shower-gels-soaps" class="dropdown-item">
+                      <i class="fas fa-soap" aria-hidden="true"></i>
+                      <span>Shower Gels & Soaps</span>
+                    </a>
+                    <a href="products.html?category=sanitary-care" class="dropdown-item">
+                      <i class="fas fa-hand-sparkles" aria-hidden="true"></i>
+                      <span>Sanitary Care</span>
+                    </a>
+                    <a href="products.html?category=oral-care" class="dropdown-item">
+                      <i class="fas fa-tooth" aria-hidden="true"></i>
+                      <span>Oral Care</span>
+                    </a>
+                    <a href="products.html?category=mens-grooming" class="dropdown-item">
+                      <i class="fas fa-razor" aria-hidden="true"></i>
+                      <span>Men's Grooming</span>
+                    </a>
+                    <a href="products.html?category=feminine-care" class="dropdown-item">
+                      <i class="fas fa-venus" aria-hidden="true"></i>
+                      <span>Feminine Care</span>
+                    </a>
+                    <a href="products.html?category=hair-care" class="dropdown-item">
+                      <i class="fas fa-cut" aria-hidden="true"></i>
+                      <span>Hair Care</span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link">Contact</a>
+              </li>
+              
+              <li class="nav-item">
+                <a href="#about" class="nav-link">About</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Navigation Actions -->
+          <div class="nav-actions">
+            <!-- Advanced Search -->
+            <div class="search-container" id="searchContainer">
+              <div class="search-input-wrapper">
+                <input
+                  type="text"
+                  placeholder="Search products, brands, conditions..."
+                  id="searchInput"
+                  class="search-input"
+                  aria-label="Search products"
+                  autocomplete="off"
+                />
+                <button class="search-btn" aria-label="Search">
+                  <i class="fas fa-search"></i>
+                </button>
+              </div>
+              
+              <!-- Search Results Dropdown -->
+              <div class="search-dropdown" id="searchDropdown" style="display: none;">
+                <div class="search-results-header">
+                  <span class="results-count">Products (<span id="resultsCount">0</span>)</span>
+                  <button class="close-search" id="closeSearch">
+                    <i class="fas fa-times"></i>
+                  </button>
+                </div>
+                
+                <div class="search-results" id="searchResults">
+                  <!-- Search results will be populated here -->
+                </div>
+                
+                <div class="search-footer">
+                  <a href="products.html" class="view-all-btn">View All Products</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cart Icon -->
+            <div class="cart-container">
+              <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+                <div class="cart-icon">
+                  <i class="fas fa-shopping-bag"></i>
+                  <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <span class="cart-text">Cart</span>
+              </a>
+            </div>
+
+            <!-- User Account -->
+            <div class="user-container">
+              <a href="#" class="user-link" aria-label="User account">
+                <div class="user-icon">
+                  <i class="fas fa-user"></i>
+                </div>
+                <span class="user-text">Account</span>
+              </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Menu -->
+      <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+          <span class="mobile-nav-title">Menu</span>
+          <button class="mobile-nav-close" id="mobileNavClose">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        
+        <div class="mobile-nav-content">
+          <div class="mobile-search">
+            <input type="text" placeholder="Search products..." class="mobile-search-input" />
+            <button class="mobile-search-btn">
+              <i class="fas fa-search"></i>
+            </button>
+          </div>
+          
+          <nav class="mobile-menu">
+            <a href="index.html" class="mobile-menu-item">Home</a>
+            <a href="products.html" class="mobile-menu-item">Shop All</a>
+            
+            <div class="mobile-menu-group">
+              <button class="mobile-menu-toggle" data-target="conditions">
+                <span>Conditions</span>
+                <i class="fas fa-chevron-right"></i>
+              </button>
+              <div class="mobile-submenu" id="conditions">
+                <a href="products.html?category=aches-pains" class="mobile-submenu-item">Aches & Pains</a>
+                <a href="products.html?category=cough-flu" class="mobile-submenu-item">Cough & Flu</a>
+                <a href="products.html?category=allergies" class="mobile-submenu-item">Allergies</a>
+                <a href="products.html?category=diabetes" class="mobile-submenu-item">Diabetes</a>
+                <a href="products.html?category=digestive" class="mobile-submenu-item">Digestive Issues</a>
+              </div>
+            </div>
+            
+            <div class="mobile-menu-group">
+              <button class="mobile-menu-toggle" data-target="prescriptions">
+                <span>Prescriptions</span>
+                <i class="fas fa-chevron-right"></i>
+              </button>
+              <div class="mobile-submenu" id="prescriptions">
+                <a href="products.html?category=family-planning" class="mobile-submenu-item">Family Planning</a>
+                <a href="products.html?category=anti-infective" class="mobile-submenu-item">Anti Infective</a>
+                <a href="products.html?category=analgesics" class="mobile-submenu-item">Analgesics</a>
+              </div>
+            </div>
+            
+            <div class="mobile-menu-group">
+              <button class="mobile-menu-toggle" data-target="personal-care">
+                <span>Personal Care</span>
+                <i class="fas fa-chevron-right"></i>
+              </button>
+              <div class="mobile-submenu" id="personal-care">
+                <a href="products.html?category=shower-gels-soaps" class="mobile-submenu-item">Shower Gels & Soaps</a>
+                <a href="products.html?category=sanitary-care" class="mobile-submenu-item">Sanitary Care</a>
+                <a href="products.html?category=oral-care" class="mobile-submenu-item">Oral Care</a>
+              </div>
+            </div>
+            
+            <a href="contact.html" class="mobile-menu-item">Contact</a>
+            <a href="#about" class="mobile-menu-item">About</a>
+          </nav>
+          
+          <div class="mobile-nav-footer">
+            <div class="mobile-contact-info">
+              <div class="mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0729211611</span>
+              </div>
+              <div class="mobile-contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@pewadawa.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Mobile Overlay -->
+      <div class="mobile-overlay" id="mobileOverlay"></div>
+    </header>
+
+    <main class="product-container">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="index.html#products">Products</a></li>
+                <li class="breadcrumb-item" id="breadcrumbCategory">Category</li>
+                <li class="breadcrumb-item" id="breadcrumbProduct">Product Name</li>
+            </ol>
+        </nav>
+
+        <!-- Product Main Section -->
+        <div class="product-main">
+            <div class="product-gallery">
+                <img id="mainImage" src="https://images.pexels.com/photos/3786157/pexels-photo-3786157.jpeg" alt="Product Image" class="main-image">
+                <div class="thumbnail-gallery" id="thumbnailGallery">
+                    <!-- Thumbnails will be loaded here -->
+                </div>
+            </div>
+
+            <div class="product-info">
+                <span class="product-badge" id="productBadge">New</span>
+                <h1 class="product-title" id="productTitle">Premium Health Product</h1>
+                <p class="product-category" id="productCategory">Health & Wellness</p>
+
+                <div class="product-rating">
+                    <div class="stars" id="productStars">
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star empty"></i>
+                    </div>
+                    <span class="rating-text" id="ratingText">(4.0) 128 reviews</span>
+                </div>
+
+                <div class="product-price">
+                    <span class="current-price" id="currentPrice">KES 1,250.00</span>
+                    <span class="original-price" id="originalPrice">KES 1,500.00</span>
+                    <span class="discount-badge">17% OFF</span>
+                </div>
+
+                <div class="product-description">
+                    <h3>Description</h3>
+                    <p id="productDescription">
+                        This premium health product is carefully formulated to support your wellness journey. 
+                        Made with high-quality ingredients and backed by scientific research.
+                    </p>
+                    <ul class="product-features" id="productFeatures">
+                        <li>High-quality ingredients</li>
+                        <li>Scientifically formulated</li>
+                        <li>Third-party tested</li>
+                        <li>No artificial preservatives</li>
+                    </ul>
+                </div>
+
+                <div class="stock-status" id="stockStatus">
+                    <i class="fas fa-check-circle"></i>
+                    <span>In Stock - Ready for Delivery</span>
+                </div>
+
+                <div class="quantity-selector">
+                    <label class="option-label">Quantity:</label>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn" onclick="updateQuantity(-1)">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <input type="number" class="quantity-input" id="quantityInput" value="1" min="1" max="10">
+                        <button class="quantity-btn" onclick="updateQuantity(1)">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-actions">
+                    <button class="add-to-cart-btn" id="addToCartBtn" onclick="addToCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Add to Cart</span>
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist()">
+                        <i class="far fa-heart"></i>
+                    </button>
+                </div>
+
+                <div class="product-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">SKU:</span>
+                        <span class="meta-value" id="productSku">PWD-001</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Category:</span>
+                        <span class="meta-value" id="metaCategory">Health & Wellness</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Brand:</span>
+                        <span class="meta-value" id="productBrand">Pewa Dawa</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Availability:</span>
+                        <span class="meta-value" id="availability">In Stock</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="showTab('description')">Description</button>
+                <button class="tab-btn" onclick="showTab('specifications')">Specifications</button>
+                <button class="tab-btn" onclick="showTab('reviews')">Reviews</button>
+                <button class="tab-btn" onclick="showTab('shipping')">Shipping</button>
+            </div>
+
+            <div id="description" class="tab-content active">
+                <h3>Product Description</h3>
+                <p>This premium health product represents the pinnacle of pharmaceutical excellence, carefully crafted to meet the highest standards of quality and efficacy. Our commitment to your health drives every aspect of our manufacturing process.</p>
+                <p>Each product undergoes rigorous testing and quality control measures to ensure consistency, purity, and potency. We source only the finest ingredients from trusted suppliers who share our commitment to excellence.</p>
+                <h4>Key Benefits:</h4>
+                <ul class="product-features">
+                    <li>Supports overall health and wellness</li>
+                    <li>Made with premium, natural ingredients</li>
+                    <li>Manufactured in certified facilities</li>
+                    <li>Third-party tested for purity and potency</li>
+                    <li>No artificial colors or preservatives</li>
+                </ul>
+            </div>
+
+            <div id="specifications" class="tab-content">
+                <h3>Product Specifications</h3>
+                <div class="meta-item">
+                    <span class="meta-label">Weight:</span>
+                    <span class="meta-value">100g</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Dimensions:</span>
+                    <span class="meta-value">10cm x 5cm x 3cm</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Shelf Life:</span>
+                    <span class="meta-value">24 months</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Storage:</span>
+                    <span class="meta-value">Store in cool, dry place</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Manufacturer:</span>
+                    <span class="meta-value">As Branded</span>
+                </div>
+            </div>
+
+            <div id="reviews" class="tab-content">
+                <div class="reviews-summary">
+                    <div class="rating-overview">
+                        <div class="average-rating">4.2</div>
+                        <div class="stars">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star empty"></i>
+                        </div>
+                        <p>Based on 128 reviews</p>
+                    </div>
+                    <div class="rating-bars">
+                        <div class="rating-bar">
+                            <span>5★</span>
+                            <div class="bar-fill">
+                                <div class="bar-progress" style="width: 60%"></div>
+                            </div>
+                            <span>60%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span>4★</span>
+                            <div class="bar-fill">
+                                <div class="bar-progress" style="width: 25%"></div>
+                            </div>
+                            <span>25%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span>3★</span>
+                            <div class="bar-fill">
+                                <div class="bar-progress" style="width: 10%"></div>
+                            </div>
+                            <span>10%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span>2★</span>
+                            <div class="bar-fill">
+                                <div class="bar-progress" style="width: 3%"></div>
+                            </div>
+                            <span>3%</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span>1★</span>
+                            <div class="bar-fill">
+                                <div class="bar-progress" style="width: 2%"></div>
+                            </div>
+                            <span>2%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">NM</div>
+                            <div>
+                                <strong>Nelson Mukanda </strong>
+                                <div class="stars">
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-date">2 days ago</span>
+                    </div>
+                    <p>Excellent product! Very effective and high quality. Fast delivery and great customer service. Highly recommended!</p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">AO</div>
+                            <div>
+                                <strong>Alex Okinyo </strong>
+                                <div class="stars">
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star empty"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-date">1 week ago</span>
+                    </div>
+                    <p>Good product overall. Works as expected and arrived on time. Would purchase again.</p>
+                </div>
+            </div>
+            <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">DL</div>
+                            <div>
+                                <strong>Derrick Lusuli </strong>
+                                <div class="stars">
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star"></i>
+                                    <i class="fas fa-star star empty"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-date">1 Month Ago </span>
+                    </div>
+                    <p>Good product overall. Works as expected and arrived on time. Would purchase again.</p>
+                </div>
+            </div>
+
+            <div id="shipping" class="tab-content">
+                <h3>Delivery Information</h3>
+                <div class="meta-item">
+                    <span class="meta-label"> Instant Delivery within (Nairobi):</span>
+                    <span class="meta-value">KES 200 - </span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Standard Delivery:</span>
+                    <span class="meta-value">KES 150 - 40-50 Minutes</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Express Delivery:</span>
+                    <span class="meta-value">KES 300 - Immediately after Order</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Free Delivery:</span>
+                    <span class="meta-value">Orders over KES 3,000</span>
+                </div>
+                <h4>Return Policy</h4>
+                <p>We offer a 5-day return policy for unopened products in original packaging. Please contact our customer service team for return authorization.</p>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="related-products">
+            <h2>Related Products</h2>
+            <div class="related-grid" id="relatedProducts">
+                <!-- Related products will be loaded here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="/Photos/Logos/Pewa Dawa logo or.svg" alt="Pewa Dawa Logo" />
+                        <h3>PEWA DAWA</h3>
+                    </div>
+                    <p>Your trusted pharmacy partner, offering high-quality, affordable health and wellness products.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                        <ul class="contact-list">
+                            <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:0729211611">0729 211 611</a>
+                            </li>
+                            <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@pewadawa.com">info@pewadawa.com</a>
+                            </li>
+                            <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <a href="https://wa.me/254729211611" target="_blank">WhatsApp Us</a>
+                            </li>
+                        </ul>
+                </div>   
+                    
+                        
+                </div>
+            </div>
+        </div>
+        <div class="follow">
+                <h4>follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-linkedin"></i>
+                </div>
+        </div>
+        <div>
+            <div class="footer-divider"></div>
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Pewa Dawa. All rights reserved.</p>
+                </div> </div>
+            <div class="footer-bottom">
+                
+            </div>
+        </div>
+    </footer>
+   <script src="script.js"></script>
+   <script src="js/modern-navbar.js"></script>
+    
+</html>

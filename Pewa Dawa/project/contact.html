@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - PEWA DAWA</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <!-- Removed duplicate navigation bar with SVG logo to avoid redundancy and errors -->
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <img src="Photos/Logos/Logo%203.png" alt="Pewa Dawa Logo" />
+          <span>PEWA DAWA</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Get in <span class="highlight">Touch</span></h1>
+        <p>
+          We're here to help you with all your health and wellness needs. Your
+          well-being is our priority.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="contact-container">
+        <!-- Contact Information -->
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+          <p>Multiple ways to reach us. We're always ready to help.</p>
+
+          <div class="contact-item">
+            <div class="icon location">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3>Address</h3>
+              <p>
+                Rubis Petrol Station, <br />
+                Bellevue, Mombasa Road,<br />
+                Nairobi, Kenya
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon phone">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3>Phone</h3>
+              <p>0729211611</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon email">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3>Email</h3>
+              <p>info@pewadawa.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon website">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3>Website</h3>
+              <p>www.pewadawa.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon hours">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3>Business Hours</h3>
+              <p>Mon - Sun: 24 hours a day</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <div class="form-header">
+            <i class="fas fa-comments"></i>
+            <h2>Send us a Message</h2>
+            <p>We'll get back to you as soon as possible</p>
+          </div>
+
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+                <i class="fas fa-user"></i>
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+                <i class="fas fa-at"></i>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Phone Number"
+                />
+                <i class="fas fa-phone"></i>
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Subject"
+                  required
+                />
+                <i class="fas fa-envelope"></i>
+              </div>
+            </div>
+
+            <div class="form-group full-width">
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell us how we can help you..."
+                required
+              ></textarea>
+              <i class="fas fa-comments"></i>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose PEWA DAWA?</h2>
+          <p>Experience the difference with our premium pharmacy services</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-truck-fast"></i>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>
+              Same-day delivery within Nairobi for urgent medications and health
+              products
+            </p>
+            <ul class="feature-list">
+              <li>Same-day delivery in Nairobi</li>
+              <li>Express delivery available</li>
+              <li>Real-time tracking</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-user-doctor"></i>
+            </div>
+            <h3>Expert Approved</h3>
+            <p>
+              All products reviewed by licensed pharmacists and healthcare
+              professionals
+            </p>
+            <ul class="feature-list">
+              <li>Licensed pharmacist review</li>
+              <li>Healthcare professional approval</li>
+              <li>Safety verified products</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-check"></i>
+            </div>
+            <h3>Quality Guaranteed</h3>
+            <p>
+              Authentic products sourced directly from certified manufacturers
+            </p>
+            <ul class="feature-list">
+              <li>100% authentic products</li>
+              <li>Certified manufacturers</li>
+              <li>Quality assurance testing</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>
+              Round-the-clock customer support for all your health inquiries
+            </p>
+            <ul class="feature-list">
+              <li>24/7 customer support</li>
+              <li>Health consultation available</li>
+              <li>Expert advice on demand</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="map-container">
+        <h2>Find Us on the Map</h2>
+        <p>Visit our location for in-person consultations and services</p>
+
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!4v1748607271859!6m8!1m7!1sLsLqm9MaGJEskzBENjHdaA!2m2!1d-1.319218212269088!2d36.83673315138702!3f238.71484127586254!4f-15.7112283661709!5f0.55977937176683"
+            style="border: 0; width: 100%; height: 400px"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Google Map showing our location"
+            title="Our Location on Google Maps"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="/project/Photos/Logos/Logo 3.png" alt="Pewa Dawa Logo" />
+          <span>PEWA DAWA</span>
+        </div>
+        <p>
+          Your trusted pharmacy partner, offering high-quality, affordable
+          health and wellness products tailored to everyday needs.
+        </p>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Pewa Dawa. All rights reserved. Made with ❤️ for your
+            health.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script></script>
+  </body>
+</html>

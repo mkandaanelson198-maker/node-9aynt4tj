@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pewa Dawa - Premium Pharmacy & Health Store</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+    
+  </head>
+  <body>
+    <!-- Navigation -->
+
+    <header
+      class="navbar"
+      role="navigation"
+      aria-label="Main Navigation"
+    >
+    
+      <div class="nav-container">
+        <div class="nav-brand">
+          <img 
+           src="svg/file (1).svg"
+           alt="PEWA DAWA" 
+           class="brand-logo"
+           
+           />
+
+        </div>
+        <nav>
+          <ul class="nav-menu" id="mainMenu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li class="dropdown" tabindex="0" aria-haspopup="true" aria-expanded="false">
+              <a href="#" class="nav-link" aria-haspopup="true">
+                Condition <i class="fas fa-chevron-down"></i>
+              </a>
+              <div class="dropdown-menu" role="menu">
+                <a href="products.html?category=aches-pains" class="dropdown-item">Aches & Pains</a>
+                <a href="#" class="dropdown-item">Aches & Pains</a>
+                <a href="#" class="dropdown-item">Cough & Cold Flu</a>
+                <a href="#" class="dropdown-item">Allergies</a>
+                <a href="#" class="dropdown-item">Diabetes</a>
+                <a href="#" class="dropdown-item">Digestive Issues</a>
+                <a href="#" class="dropdown-item">Oral Care</a>
+                <a href="#" class="dropdown-item">Bites & Stings</a>
+                <a href="#" class="dropdown-item">First Aid & Bandages</a>
+                <a href="#" class="dropdown-item">Anti Infectives</a>
+              </div>
+            </li>
+            <li class="dropdown" tabindex="0" aria-haspopup="true" aria-expanded="false">
+              <a href="#" class="nav-link" aria-haspopup="true">
+                Prescriptions <i class="fas fa-chevron-down"></i>
+              </a>
+              <div class="dropdown-menu" role="menu">
+                <a href="#" class="dropdown-item">Family Planning</a>
+                <a href="#" class="dropdown-item">Anti Infective</a>
+                <a href="#" class="dropdown-item">Analgesics</a>
+                <a href="#" class="dropdown-item">Genito-Urinary</a>
+                <a href="#" class="dropdown-item">Dermatological</a>
+                <a href="#" class="dropdown-item">Health care Equipent</a>
+                <a href="#" class="dropdown-item">Anti Allergens</a>
+              </div>
+            </li>
+            <li class="dropdown" tabindex="0" aria-haspopup="true" aria-expanded="false">
+              <a href="#" class="nav-link" aria-haspopup="true">
+                Personal Care <i class="fas fa-chevron-down"></i>
+              </a>
+              <div class="dropdown-menu" role="menu">
+                <a href="#" class="dropdown-item">Shower Gels & Soaps</a>
+                <a href="#" class="dropdown-item">Sanitary Care</a>
+                <a href="#" class="dropdown-item">Oral Care</a>
+                <a href="#" class="dropdown-item">Mens Grooming</a>
+                <a href="#" class="dropdown-item">Feminine Care</a>
+                <a href="#" class="dropdown-item">Deodorants</a>
+                <a href="#" class="dropdown-item">Hair Care</a>
+                <a href="#" class="dropdown-item">Foot Care</a>
+                <a href="#" class="dropdown-item">Eye Care</a>
+                <a href="#" class="dropdown-item">Intimate Care</a>
+              </div>
+            </li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Search products..."
+              id="searchInput"
+              aria-label="Search products"
+            />
+            <i class="fas fa-search"></i>
+          </div>
+    
+
+          
+          <div class="cart-icon" aria-label="Shopping cart">
+            <a href="cart.html">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count">0</span>
+            </a>
+          </div>
+          <div class="user-icon" aria-label="User account">
+            <i class="fas fa-user-circle"></i>
+          </div>
+          <button
+            class="mobile-menu-toggle"
+            aria-label="Open menu"
+            aria-controls="mainMenu"
+            aria-expanded="false"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-background">
+       <div class="slider-container">
+                <div class="slider">
+                    <!-- Slides will be injected here -->
+                </div>
+                <button class="slider-nav prev-slide"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-nav next-slide"><i class="fas fa-chevron-right"></i></button>
+            </div> 
+       <div class="slider-overlay">
+          <img
+          src="/project/Photos/cover/L1.jpg"
+          class="slider-image active"
+          alt="slider 1"
+          />
+         <img
+          src="/project/Photos/cover/LL6.png"
+          class="slider-image active"
+          alt="slider 2"
+         />
+         <img
+          src="/project/Photos/cover/LL7.png"
+          class="slider-image"
+          alt="slider 3"
+         />
+         <img
+          src="/project/Photos/cover/LL6.png"
+          class="slider-image"
+          alt="slider 4"
+         > 
+        </div>
+      
+        <div class="hero-overlay">
+
+        </div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">Your Health, Our Priority</h1>
+        <p class="hero-subtitle">
+          Discover premium pharmaceutical products and wellness solutions
+          trusted by healthcare professionals
+        </p>
+        <div class="hero-buttons">
+          <button class="cta-button primary" onclick="scrollToProducts()">
+            <span>Shop Now</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+          <button class="cta-button secondary" onclick="scrollToAbout()">
+            <span>Learn More</span>
+            <i class="fas fa-info-circle"></i>
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">10,000+</span>
+            <span class="stat-label">Products</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">50,000+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <i class="fas fa-shield-check"></i>
+            <span>Licensed Pharmacy</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-truck-fast"></i>
+            <span>Same Day Delivery</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-user-doctor"></i>
+            <span>Expert Approved</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-award"></i>
+            <span>Quality Guaranteed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by Category</h2>
+          <p>Find exactly what you need for your health and wellness journey</p>
+        </div>
+
+        <div class="categories-grid">
+          <div class="category-card" data-category="skincare">
+            <div class="category-image">
+              <img
+                src="https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg"
+                alt="Skincare"
+              />
+              <div class="category-overlay">
+                <span class="category-count">500+ Products</span>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3>Skincare</h3>
+              <p>Premium skincare solutions for all skin types</p>
+              <button class="category-btn">Shop Now</button>
+            </div>
+          </div>
+
+          <div class="category-card" data-category="supplements">
+            <div class="category-image">
+              <img
+                src="https://images.pexels.com/photos/10132272/pexels-photo-10132272.jpeg"
+                alt="Supplements"
+              />
+              <div class="category-overlay">
+                <span class="category-count">300+ Products</span>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3>Supplements</h3>
+              <p>Essential vitamins and minerals for optimal health</p>
+              <button class="category-btn">Shop Now</button>
+            </div>
+          </div>
+
+          <div class="category-card" data-category="baby">
+            <div class="category-image">
+              <img
+                src="https://www.mommypure.com/cdn/shop/products/250_1_5f6e82cb-928b-4685-a4eb-30ebb112ba28_1024x1024.jpg?v=1623190504"
+                alt="Baby Care"
+              />
+              <div class="category-overlay">
+                <span class="category-count">200+ Products</span>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3>Baby Care</h3>
+              <p>Gentle care products for your little ones</p>
+              <button class="category-btn">Shop Now</button>
+            </div>
+          </div>
+
+          <div class="category-card" data-category="haircare">
+            <div class="category-image">
+              <img
+                src="https://images.pexels.com/photos/31810255/pexels-photo-31810255.jpeg"
+                alt="Hair Care"
+              />
+              <div class="category-overlay">
+                <span class="category-count">250+ Products</span>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3>Hair Care</h3>
+              <p>Professional hair treatments and styling products</p>
+              <button class="category-btn">Shop Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section" id="products">
+      <div class="container">
+        <div class="filters-header">
+          <h2>Our Premium Products</h2>
+          <p>Expertly curated health and wellness solutions</p>
+        </div>
+
+        <div class="filters-bar">
+          <div class="filter-group">
+            <label>Category</label>
+            <select id="categoryFilter">
+              <option value="">All Categories</option>
+              <option value="antiparasitic">Anti-parasitic</option>
+              <option value="ulcers and pain relief">Ulcers and Pain Relief</option>
+              <option value="anticoagulant">Anticoagulant</option>
+              <option value="antacids & digestion">Antacids & Digestion</option>
+              <option value="antibiotics">Antibiotics</option>
+              <option value="chronic care">Chronic Care</option>
+              <option value="neurology">Neurological and Anxiety</option>
+              <option value="hypertension">High blood pressure Care</option>
+              <option value="steroid">Steroid</option>
+              <option value="gastrointestinal">Gastrointestinal</option>
+              <option value="antimalarial">Malaria Treatment</option>
+              <option value="skincare">Skincare</option>
+              <option value="contraceptives">Contraceptives</option>
+              <option value="respiratory">Respiratory</option>
+              <option value="acne">Acne Treatment</option>
+              <option value="haircare">Hair Care</option>
+              <option value="supplements">Supplements</option>
+              <option value="water & beverages">Water and Beverages</option>
+              <option value="babycare">Baby Care</option>
+              <option value="Menstrual care">Menstrual Care</option>
+              <option value="pharmacy">Pharmacy</option>
+              <option value="antiseptics">Antseptics</option>
+              <option value="first-aid">First Aid</option>
+              <option value="oral-care">Oral Care</option>
+              <option value="eyecare">Eye Care</option>
+              <option value="pain relief">Pain Relief</option>
+              <option value="prescription">Prescription medications</option>
+              <option value="Aches & Pain">Aches & Pain</option>
+              <option value="cough & flu">Cough & Flu</option>
+              <option value="allergies">Allergies</option>
+              <option value="diabetes">Diabetes</option>
+              <option value="medical devices">Medical Devices</option>
+              <option value="men personal care">Men Personal Care</option>
+              <option value="women personal care">Women Personal Care</option>
+              <option value="vaccines">Vacccines</option>
+              <option value="cancer treatment">Cancer Treatment</option>
+              <option value="specialty medicines - HIV">Special Medication</option>
+
+            
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label>Price Range</label>
+            <select id="priceFilter">
+              <option value="">All Prices</option>
+              <option value="0-100">KES 0 - 100</option>
+              <option value="100-500">KES 100 - 500</option>
+              <option value="500-1000">KES 500 - 1000</option>
+              <option value="1000+">KES 1000+</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label>Sort By</label>
+            <select id="sortFilter">
+              <option value="name">Name A-Z</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="popular">Most Popular</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid" id="productsGrid">
+          <!-- Products will be dynamically loaded here -->
+        </div>
+
+        <div class="load-more-container">
+          <button class="load-more-btn" id="loadMoreBtn">
+            <span>Load More Products</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About PEWA DAWA</h2>
+            <p class="about-intro">
+              Your trusted pharmacy partner, offering high-quality, affordable
+              health and wellness products tailored to everyday needs.
+            </p>
+
+            <div class="about-features">
+              <div class="about-feature">
+                <i class="fas fa-certificate"></i>
+                <div>
+                  <h4>Licensed & Certified</h4>
+                  <p>
+                    Fully licensed pharmacy with certified healthcare
+                    professionals
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-feature">
+                <i class="fas fa-microscope"></i>
+                <div>
+                  <h4>Quality Tested</h4>
+                  <p>
+                    All products undergo rigorous quality testing and
+                    verification
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-feature">
+                <i class="fas fa-heart"></i>
+                <div>
+                  <h4>Customer Care</h4>
+                  <p>
+                    Dedicated to providing exceptional customer service and
+                    support
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <img
+              src="https://images.pexels.com/photos/32417921/pexels-photo-32417921.jpeg"
+              alt="Pharmacy Team"
+            />
+            <div class="about-stats">
+              <div class="about-stat">
+                <span class="stat-number">12+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">95%</span>
+                <span class="stat-label">Customer Satisfaction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose PEWA DAWA?</h2>
+          <p>Experience the difference with our premium pharmacy services</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-truck-fast"></i>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>
+              Same-day delivery within Nairobi for urgent medications and health
+              products
+            </p>
+            <ul class="feature-list">
+              <li>Same-day delivery in Nairobi</li>
+              <li>Express delivery available</li>
+              <li>Real-time tracking</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-user-doctor"></i>
+            </div>
+            <h3>Expert Approved</h3>
+            <p>
+              All products reviewed by licensed pharmacists and healthcare
+              professionals
+            </p>
+            <ul class="feature-list">
+              <li>Licensed pharmacist review</li>
+              <li>Healthcare professional approval</li>
+              <li>Safety verified products</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-check"></i>
+            </div>
+            <h3>Quality Guaranteed</h3>
+            <p>
+              Authentic products sourced directly from certified manufacturers
+            </p>
+            <ul class="feature-list">
+              <li>100% authentic products</li>
+              <li>Certified manufacturers</li>
+              <li>Quality assurance testing</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>
+              Round-the-clock customer support for all your health inquiries
+            </p>
+            <ul class="feature-list">
+              <li>24/7 customer support</li>
+              <li>Health consultation available</li>
+              <li>Expert advice on demand</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="newsletter-text">
+            <h2>Stay Updated with Health Tips</h2>
+            <p>
+              Subscribe to our newsletter for the latest health tips, product
+              updates, and exclusive offers
+            </p>
+          </div>
+          <div class="newsletter-form">
+            <form id="newsletterForm">
+              <div class="form-group">
+                <input
+                  type="email"
+                  placeholder="Enter your email address"
+                  required
+                />
+                <button type="submit">
+                  <span>Subscribe</span>
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-brand">
+              <img
+                src="/project/Photos/Logos/Pewa Dawa logo or.jpg"
+                alt="Pewa Dawa Logo"
+              />
+              <h3>PEWA DAWA</h3>
+            </div>
+            <p>
+              Your trusted pharmacy partner, offering high-quality, affordable
+              health and wellness products tailored to everyday needs.
+            </p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">Personal Care Shop</a></li>
+              <li><a href="#">Pharmacy Shop</a></li>
+              <li><a href="#">Skin Care</a></li>
+              <li><a href="#">Baby Care</a></li>
+              <li><a href="#">Supplements</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Customer Service</h4>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Returns & Exchanges</a></li>
+              <li><a href="#">Track Your Order</a></li>
+              <li><a href="#">Prescription Services</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Contact Info</h4>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span
+                  >Rubis Petrol Station, Bellevue, Mombasa Road, Nairobi,
+                  Kenya</span
+                >
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0729211611</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@pewadawa.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-globe"></i>
+                <span>www.pewadawa.com</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Find Us</h4>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!4v1748607271859!6m8!1m7!1sLsLqm9MaGJEskzBENjHdaA!2m2!1d-1.319218212269088!2d36.83673315138702!3f238.71484127586254!4f-15.7112283661709!5f0.55977937176683"
+                width="100%"
+                height="200"
+                style="border: 0; border-radius: 8px"
+                allowfullscreen
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+            <form action="http://localhost:5000/stkpush" method="post">
+             <label>Phone Number:</label><br>
+             <input type="text" name="phone" placeholder="2547XXXXXXXX" required><br>
+             <button type="submit">Pay Now</button>
+            </form>
+          </div>
+        </div>
+        <div class="follow">
+                <h4>follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-linkedin"></i>
+                    <i class="fa fa-whatsapp" aria-hidden="true"></i>"></i>
+                </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-divider"></div>
+          <div class="footer-bottom-content">
+            <p>
+              &copy; 2025 Pewa Dawa. All rights reserved. Made with
+              <i class="fas fa-heart"></i> for your health.
+            </p>
+            <div class="footer-links">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="module" src="/src 1/main.tsx"></script>
+
+  </body>
+</html>
